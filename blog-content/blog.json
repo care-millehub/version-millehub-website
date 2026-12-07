@@ -1,4 +1,22 @@
 [
+        {
+        "slug": "dari_fyp_ke_meja_makan",
+        "dataCategory" : "business insight",
+        "title": "Dari For Your Page (FYP) ke Meja Makan: Bagaimana Konten Digital Mengubah Cara Customer Memilih Restoran",
+        "summary": "Bagaimana konten media sosial mempengaruhi keputusan customer untuk datang ke restoran? Pelajari strategi digital marketing F&B dari discovery hingga transaksi.",
+        "author": "Mega Febriyanti",
+        "date": "2026-12-04",
+        "image": "https://raw.githubusercontent.com/care-millehub/version-millehub-website/main/blog-content/img/47_fyp_ke_meja_makan.webp"
+    },
+    {
+        "slug": "fitur_inventory_forecasting",
+        "dataCategory" : "tech & future trend",
+        "title": "Fitur Smart Inventory Forecasting untuk Membantu Bisnis Memprediksi Kebutuhan Stok dan Mengambil Keputusan Lebih Tepat",
+        "summary": "Mengelola persediaan bukan hanya tentang mengetahui jumlah stok yang tersedia saat ini. Bisnis juga perlu memahami produk apa yang berpotensi habis, barang mana yang mulai menumpuk, serta kapan waktu yang tepat untuk melakukan pengadaan agar kebutuhan operasional tetap terpenuhi.",
+        "author": "Linggi",
+        "date": "2026-12-04",
+        "image": "https://raw.githubusercontent.com/care-millehub/version-millehub-website/main/blog-content/img/46_fitur_inventory_forecasting.webp"
+    },
     {
         "slug": "dine_in_takeaway_atau_delivery",
         "dataCategory" : "business insight",
